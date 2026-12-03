@@ -1,5 +1,5 @@
 {
-  "cash": 14499.270720000146,
+  "cash": 12582.696540000179,
   "start_capital": 1000000,
   "positions": {
     "MOTILALOFS.NS": {
@@ -44,20 +44,6 @@
       "stop": 369.42,
       "target": 502.56
     },
-    "MEESHO.NS": {
-      "qty": 428,
-      "entry": 233.55,
-      "date": "2026-11-06",
-      "stop": 214.73,
-      "target": 271.19
-    },
-    "BAJAJ-AUTO.NS": {
-      "qty": 9,
-      "entry": 10900.0,
-      "date": "2026-11-06",
-      "stop": 10375.52,
-      "target": 11948.96
-    },
     "FEDERALBNK.NS": {
       "qty": 290,
       "entry": 359.7,
@@ -71,6 +57,20 @@
       "date": "2026-11-20",
       "stop": 132.74,
       "target": 175.52
+    },
+    "AHCL.NS": {
+      "qty": 3658,
+      "entry": 28.86,
+      "date": "2026-12-03",
+      "stop": 26.18,
+      "target": 34.22
+    },
+    "BLUEJET.NS": {
+      "qty": 197,
+      "entry": 534.9,
+      "date": "2026-12-03",
+      "stop": 498.02,
+      "target": 608.66
     }
   },
   "history": [
@@ -93,6 +93,26 @@
       "reason": "stop-loss",
       "entry_date": "2026-11-06",
       "exit_date": "2026-11-20"
+    },
+    {
+      "symbol": "MEESHO.NS",
+      "entry": 233.55,
+      "exit": 271.19,
+      "qty": 428,
+      "pnl": 15893.89,
+      "reason": "target",
+      "entry_date": "2026-11-06",
+      "exit_date": "2026-12-03"
+    },
+    {
+      "symbol": "BAJAJ-AUTO.NS",
+      "entry": 10900.0,
+      "exit": 10375.52,
+      "qty": 9,
+      "pnl": -4911.8,
+      "reason": "stop-loss",
+      "entry_date": "2026-11-06",
+      "exit_date": "2026-12-03"
     }
   ]
 }
