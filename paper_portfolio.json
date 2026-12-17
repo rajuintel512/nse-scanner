@@ -1,21 +1,7 @@
 {
-  "cash": 12582.696540000179,
+  "cash": 7131.66576000028,
   "start_capital": 1000000,
   "positions": {
-    "MOTILALOFS.NS": {
-      "qty": 90,
-      "entry": 1102.0,
-      "date": "2026-11-06",
-      "stop": 1013.6,
-      "target": 1278.8
-    },
-    "IKIO.NS": {
-      "qty": 480,
-      "entry": 195.0,
-      "date": "2026-11-06",
-      "stop": 174.18,
-      "target": 236.64
-    },
     "REGAAL.NS": {
       "qty": 1126,
       "entry": 88.77,
@@ -58,19 +44,33 @@
       "stop": 132.74,
       "target": 175.52
     },
-    "AHCL.NS": {
-      "qty": 3658,
-      "entry": 28.86,
-      "date": "2026-12-03",
-      "stop": 26.18,
-      "target": 34.22
+    "ATHERENERG.NS": {
+      "qty": 47,
+      "entry": 2155.1,
+      "date": "2026-12-17",
+      "stop": 2012.04,
+      "target": 2441.22
     },
-    "BLUEJET.NS": {
-      "qty": 197,
-      "entry": 534.9,
-      "date": "2026-12-03",
-      "stop": 498.02,
-      "target": 608.66
+    "UNICHEMLAB.NS": {
+      "qty": 182,
+      "entry": 558.15,
+      "date": "2026-12-17",
+      "stop": 515.97,
+      "target": 642.51
+    },
+    "VADILALIND.NS": {
+      "qty": 13,
+      "entry": 7361.0,
+      "date": "2026-12-17",
+      "stop": 6899.78,
+      "target": 8283.44
+    },
+    "LT.NS": {
+      "qty": 23,
+      "entry": 4290.0,
+      "date": "2026-12-17",
+      "stop": 4144.42,
+      "target": 4581.16
     }
   },
   "history": [
@@ -113,6 +113,46 @@
       "reason": "stop-loss",
       "entry_date": "2026-11-06",
       "exit_date": "2026-12-03"
+    },
+    {
+      "symbol": "MOTILALOFS.NS",
+      "entry": 1102.0,
+      "exit": 1278.8,
+      "qty": 90,
+      "pnl": 15697.73,
+      "reason": "target",
+      "entry_date": "2026-11-06",
+      "exit_date": "2026-12-17"
+    },
+    {
+      "symbol": "IKIO.NS",
+      "entry": 195.0,
+      "exit": 174.18,
+      "qty": 480,
+      "pnl": -10170.81,
+      "reason": "stop-loss",
+      "entry_date": "2026-11-06",
+      "exit_date": "2026-12-17"
+    },
+    {
+      "symbol": "AHCL.NS",
+      "entry": 28.86,
+      "exit": 26.18,
+      "qty": 3658,
+      "pnl": -10004.78,
+      "reason": "stop-loss",
+      "entry_date": "2026-12-03",
+      "exit_date": "2026-12-17"
+    },
+    {
+      "symbol": "BLUEJET.NS",
+      "entry": 534.9,
+      "exit": 498.02,
+      "qty": 197,
+      "pnl": -7468.85,
+      "reason": "stop-loss",
+      "entry_date": "2026-12-03",
+      "exit_date": "2026-12-17"
     }
   ]
 }
