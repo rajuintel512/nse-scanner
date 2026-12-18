@@ -1,14 +1,7 @@
 {
-  "cash": 7131.66576000028,
+  "cash": 18626.993060000328,
   "start_capital": 1000000,
   "positions": {
-    "REGAAL.NS": {
-      "qty": 1126,
-      "entry": 88.77,
-      "date": "2026-11-06",
-      "stop": 80.83,
-      "target": 104.65
-    },
     "ICICIBANK.NS": {
       "qty": 63,
       "entry": 1571.2,
@@ -29,13 +22,6 @@
       "date": "2026-11-06",
       "stop": 369.42,
       "target": 502.56
-    },
-    "FEDERALBNK.NS": {
-      "qty": 290,
-      "entry": 359.7,
-      "date": "2026-11-11",
-      "stop": 340.72,
-      "target": 397.66
     },
     "AJMERA.NS": {
       "qty": 715,
@@ -71,6 +57,20 @@
       "date": "2026-12-17",
       "stop": 4144.42,
       "target": 4581.16
+    },
+    "GRAPHITE.NS": {
+      "qty": 118,
+      "entry": 868.0,
+      "date": "2026-12-18",
+      "stop": 810.54,
+      "target": 982.92
+    },
+    "MEDANTA.NS": {
+      "qty": 64,
+      "entry": 1598.5,
+      "date": "2026-12-18",
+      "stop": 1491.6,
+      "target": 1812.3
     }
   },
   "history": [
@@ -153,6 +153,26 @@
       "reason": "stop-loss",
       "entry_date": "2026-12-03",
       "exit_date": "2026-12-17"
+    },
+    {
+      "symbol": "REGAAL.NS",
+      "entry": 88.77,
+      "exit": 104.65,
+      "qty": 1126,
+      "pnl": 17663.09,
+      "reason": "target",
+      "entry_date": "2026-11-06",
+      "exit_date": "2026-12-18"
+    },
+    {
+      "symbol": "FEDERALBNK.NS",
+      "entry": 359.7,
+      "exit": 340.72,
+      "qty": 290,
+      "pnl": -5707.32,
+      "reason": "stop-loss",
+      "entry_date": "2026-11-11",
+      "exit_date": "2026-12-18"
     }
   ]
 }
