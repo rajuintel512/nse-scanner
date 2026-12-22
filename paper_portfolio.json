@@ -1,5 +1,5 @@
 {
-  "cash": 18626.993060000328,
+  "cash": 6101.017800000351,
   "start_capital": 1000000,
   "positions": {
     "ICICIBANK.NS": {
@@ -37,13 +37,6 @@
       "stop": 2012.04,
       "target": 2441.22
     },
-    "UNICHEMLAB.NS": {
-      "qty": 182,
-      "entry": 558.15,
-      "date": "2026-12-17",
-      "stop": 515.97,
-      "target": 642.51
-    },
     "VADILALIND.NS": {
       "qty": 13,
       "entry": 7361.0,
@@ -58,19 +51,26 @@
       "stop": 4144.42,
       "target": 4581.16
     },
-    "GRAPHITE.NS": {
-      "qty": 118,
-      "entry": 868.0,
-      "date": "2026-12-18",
-      "stop": 810.54,
-      "target": 982.92
-    },
     "MEDANTA.NS": {
       "qty": 64,
       "entry": 1598.5,
       "date": "2026-12-18",
       "stop": 1491.6,
       "target": 1812.3
+    },
+    "ALIVUS.NS": {
+      "qty": 68,
+      "entry": 1482.0,
+      "date": "2026-12-22",
+      "stop": 1384.26,
+      "target": 1677.48
+    },
+    "ALEMBICLTD.NS": {
+      "qty": 893,
+      "entry": 113.0,
+      "date": "2026-12-22",
+      "stop": 104.06,
+      "target": 130.88
     }
   },
   "history": [
@@ -173,6 +173,26 @@
       "reason": "stop-loss",
       "entry_date": "2026-11-11",
       "exit_date": "2026-12-18"
+    },
+    {
+      "symbol": "UNICHEMLAB.NS",
+      "entry": 558.15,
+      "exit": 515.97,
+      "qty": 182,
+      "pnl": -7872.25,
+      "reason": "stop-loss",
+      "entry_date": "2026-12-17",
+      "exit_date": "2026-12-22"
+    },
+    {
+      "symbol": "GRAPHITE.NS",
+      "entry": 868.0,
+      "exit": 810.54,
+      "qty": 118,
+      "pnl": -6978.35,
+      "reason": "stop-loss",
+      "entry_date": "2026-12-18",
+      "exit_date": "2026-12-22"
     }
   ]
 }
