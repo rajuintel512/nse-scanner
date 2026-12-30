@@ -1,5 +1,5 @@
 {
-  "cash": 6101.017800000351,
+  "cash": 17448.36975000036,
   "start_capital": 1000000,
   "positions": {
     "ICICIBANK.NS": {
@@ -22,13 +22,6 @@
       "date": "2026-11-06",
       "stop": 369.42,
       "target": 502.56
-    },
-    "AJMERA.NS": {
-      "qty": 715,
-      "entry": 147.0,
-      "date": "2026-11-20",
-      "stop": 132.74,
-      "target": 175.52
     },
     "ATHERENERG.NS": {
       "qty": 47,
@@ -65,12 +58,19 @@
       "stop": 1384.26,
       "target": 1677.48
     },
-    "ALEMBICLTD.NS": {
-      "qty": 893,
-      "entry": 113.0,
-      "date": "2026-12-22",
-      "stop": 104.06,
-      "target": 130.88
+    "CPPLUS.NS": {
+      "qty": 21,
+      "entry": 4720.5,
+      "date": "2026-12-30",
+      "stop": 4364.58,
+      "target": 5432.34
+    },
+    "TPLPLASTEH.NS": {
+      "qty": 953,
+      "entry": 80.79,
+      "date": "2026-12-30",
+      "stop": 70.31,
+      "target": 101.75
     }
   },
   "history": [
@@ -193,6 +193,26 @@
       "reason": "stop-loss",
       "entry_date": "2026-12-18",
       "exit_date": "2026-12-22"
+    },
+    {
+      "symbol": "AJMERA.NS",
+      "entry": 147.0,
+      "exit": 132.74,
+      "qty": 715,
+      "pnl": -10395.91,
+      "reason": "stop-loss",
+      "entry_date": "2026-11-20",
+      "exit_date": "2026-12-30"
+    },
+    {
+      "symbol": "ALEMBICLTD.NS",
+      "entry": 113.0,
+      "exit": 104.06,
+      "qty": 893,
+      "pnl": -8177.25,
+      "reason": "stop-loss",
+      "entry_date": "2026-12-22",
+      "exit_date": "2026-12-30"
     }
   ]
 }
