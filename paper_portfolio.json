@@ -1,5 +1,5 @@
 {
-  "cash": 17448.36975000036,
+  "cash": 12476.309790000392,
   "start_capital": 1000000,
   "positions": {
     "ICICIBANK.NS": {
@@ -37,13 +37,6 @@
       "stop": 6899.78,
       "target": 8283.44
     },
-    "LT.NS": {
-      "qty": 23,
-      "entry": 4290.0,
-      "date": "2026-12-17",
-      "stop": 4144.42,
-      "target": 4581.16
-    },
     "MEDANTA.NS": {
       "qty": 64,
       "entry": 1598.5,
@@ -71,6 +64,13 @@
       "date": "2026-12-30",
       "stop": 70.31,
       "target": 101.75
+    },
+    "MBAPL.NS": {
+      "qty": 489,
+      "entry": 204.7,
+      "date": "2026-12-31",
+      "stop": 193.82,
+      "target": 226.46
     }
   },
   "history": [
@@ -213,6 +213,16 @@
       "reason": "stop-loss",
       "entry_date": "2026-12-22",
       "exit_date": "2026-12-30"
+    },
+    {
+      "symbol": "LT.NS",
+      "entry": 4290.0,
+      "exit": 4144.42,
+      "qty": 23,
+      "pnl": -3542.33,
+      "reason": "stop-loss",
+      "entry_date": "2026-12-17",
+      "exit_date": "2026-12-31"
     }
   ]
 }
